@@ -19,6 +19,7 @@ target/
 /venti-*.tar.gz
 /venti-*.tar.gz.sha256
 /release-notes.md
+result*
 *.tar.gz
 *.tgz
 *.tar.bz2
@@ -123,6 +124,7 @@ $RECYCLE.BIN/
 *.temp
 .zcompdump*
 .python-version
+
 
 # ─────────────────────────────────────────────
 # other stuff :)
