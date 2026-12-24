@@ -44,6 +44,15 @@ yay -S venti-bin
 
 use `paru -S venti-bin` if you use **paru**.
 
+### nix
+
+`flake.nix` and `nix/package.nix` are provided 
+
+```bash
+nix run github:programmersd21/venti
+nix profile add github:programmersd21/venti 
+```
+
 ### build from source
 
 ```bash
